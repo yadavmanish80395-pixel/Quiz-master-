@@ -1,0 +1,170 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>QuizMaster | Online Quiz</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- START SCREEN -->
+        <section id="startScreen" class="screen start-screen">
+
+            <div class="logo">🧠 QuizMaster</div>
+
+            <div class="tag">ONLINE QUIZ APPLICATION</div>
+
+            <h1>Test Your<br><span>Knowledge</span></h1>
+
+            <p class="subtitle">
+                Challenge yourself with exciting questions
+                and discover your knowledge level.
+            </p>
+
+            <div class="info-box">
+
+                <div>
+                    <h3>10</h3>
+                    <p>Questions</p>
+                </div>
+
+                <div>
+                    <h3>15</h3>
+                    <p>Minutes</p>
+                </div>
+
+                <div>
+                    <h3>4</h3>
+                    <p>Options</p>
+                </div>
+
+            </div>
+
+            <button id="startBtn" class="primary-btn">
+                Start Quiz →
+            </button>
+
+        </section>
+
+
+        <!-- QUIZ SCREEN -->
+        <section id="quizScreen" class="screen hidden">
+
+            <div class="quiz-header">
+
+                <div class="logo">🧠 QuizMaster</div>
+
+                <div id="timer" class="timer">
+                    ⏱ 15:00
+                </div>
+
+            </div>
+
+            <div class="progress-area">
+
+                <span id="questionCount">
+                    Question 1 of 10
+                </span>
+
+                <span id="progressPercent">
+                    10%
+                </span>
+
+            </div>
+
+            <div class="progress-bar">
+
+                <div id="progressFill" class="progress-fill"></div>
+
+            </div>
+
+            <h2 id="question" class="question">
+                Question will appear here
+            </h2>
+
+            <div id="options" class="options">
+
+                <button class="option"></button>
+                <button class="option"></button>
+                <button class="option"></button>
+                <button class="option"></button>
+
+            </div>
+
+            <div class="navigation">
+
+                <button id="prevBtn" class="secondary-btn" disabled>
+                    ← Previous
+                </button>
+
+                <button id="nextBtn" class="primary-btn" disabled>
+                    Next →
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- RESULT SCREEN -->
+        <section id="resultScreen" class="screen hidden">
+
+            <div class="logo">🧠 QuizMaster</div>
+
+            <div class="result-icon">🏆</div>
+
+            <h1>Quiz Completed!</h1>
+
+            <p class="subtitle">
+                Great job! Here is your result.
+            </p>
+
+            <div class="score-circle">
+
+                <h2 id="score">0/10</h2>
+
+                <p>Your Score</p>
+
+            </div>
+
+            <h2 id="resultMessage" class="result-message">
+                Keep learning!
+            </h2>
+
+            <div class="result-details">
+
+                <div>
+                    <span>Correct</span>
+                    <strong id="correctCount">0</strong>
+                </div>
+
+                <div>
+                    <span>Incorrect</span>
+                    <strong id="wrongCount">0</strong>
+                </div>
+
+                <div>
+                    <span>Percentage</span>
+                    <strong id="percentage">0%</strong>
+                </div>
+
+            </div>
+
+            <button id="restartBtn" class="primary-btn">
+                ↻ Restart Quiz
+            </button>
+
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
